@@ -2,8 +2,9 @@ theme = Catppuccin Mocha
 background-opacity = 0.85
 background-blur-radius = 20
 
-font-family = JetBrainsMonoNL Nerd Font
+font-family = JetBrains Mono NL
 font-size = 18
+font-style = Regular
 cursor-style = block
 cursor-style-blink = false
 cursor-color = cell-foreground
